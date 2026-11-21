@@ -64,6 +64,13 @@ function ShellInner({ module, children }: { module: string; children: ReactNode 
           </select>
           <Link
             to="/$space/$module"
+            params={{ space, module: 'workflow' }}
+            className="border border-[#62d4c7]/40 bg-[#e8f4f2] px-3 py-2 rounded-md text-sm font-medium text-[#087f80] hover:bg-[#dff0ec]"
+          >
+            ◎ Tour
+          </Link>
+          <Link
+            to="/$space/$module"
             params={{ space, module: 'copilot' }}
             className="border border-[#d5dfe8] px-3 py-2 rounded-md text-sm hover:bg-[#e8f4f2]"
           >

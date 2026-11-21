@@ -40,10 +40,17 @@ export function LandingPage() {
             </Link>
             <Link
               to="/$space/$module"
+              params={{ space: 'demo', module: 'workflow' }}
+              className="inline-flex items-center px-6 py-3 rounded-lg border border-white/25 text-white hover:bg-white/10 transition"
+            >
+              Visual system tour
+            </Link>
+            <Link
+              to="/$space/$module"
               params={{ space: 'demo', module: 'live-test' }}
               className="inline-flex items-center px-6 py-3 rounded-lg border border-white/25 text-white hover:bg-white/10 transition"
             >
-              Open integration test lab
+              Integration test lab
             </Link>
           </div>
           <div className="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4">

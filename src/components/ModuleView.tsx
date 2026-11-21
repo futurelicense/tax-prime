@@ -11,6 +11,7 @@ import { logAudit, useWorkspace } from '~/hooks/useWorkspace'
 import { apiFetch } from '~/lib/api-fetch'
 import { IntegrationLab } from '~/components/IntegrationLab'
 import { WorkflowOutline } from '~/components/WorkflowOutline'
+import { SystemTourGuide } from '~/components/SystemTourGuide'
 import {
   DataHubExtra,
   GovernanceSection,
@@ -202,17 +203,30 @@ export function ModuleView({ module }: { module: ModuleSlug }) {
   let body: React.ReactNode = null
 
   if (module === 'workflow') {
-    body = <WorkflowOutline space={space} />
+    body = (
+      <>
+        <SystemTourGuide space={space} />
+        <div className="mt-8">
+          <Card title="Step-by-step checklist">
+            <WorkflowOutline space={space} />
+          </Card>
+        </div>
+      </>
+    )
   }
 
   if (module === 'dashboard') {
     body = (
       <>
-        <Card title="System workflow">
+        <Card title="Visual system tour">
           <WorkflowOutline space={space} compact />
           <div className="mt-3">
-            <Link to="/$space/$module" params={{ space, module: 'workflow' }} className="text-[#087f80] text-sm font-medium">
-              View full workflow guide →
+            <Link
+              to="/$space/$module"
+              params={{ space, module: 'workflow' }}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#087f80] text-white text-sm font-medium hover:bg-[#0a9495]"
+            >
+              ◎ Open interactive tour guide →
             </Link>
           </div>
         </Card>

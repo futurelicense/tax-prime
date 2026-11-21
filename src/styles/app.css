@@ -42,3 +42,8 @@
 .tp-login-hero {
   background: linear-gradient(145deg, #122d43 0%, #0a1a28 100%);
 }
+
+.tp-tour button:focus-visible {
+  outline: 2px solid #62d4c7;
+  outline-offset: 2px;
+}

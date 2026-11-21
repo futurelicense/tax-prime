@@ -28,7 +28,7 @@ When `TAX_PRIME_ACCESS_PASSWORD` is set:
 
 Check integration status: `GET /api/health`
 
-Open [http://localhost:3000](http://localhost:3000) for the landing page. In the app, open **System Workflow** (`/demo/workflow`) or see [docs/USER-WORKFLOW.md](docs/USER-WORKFLOW.md).
+Open [http://localhost:3000](http://localhost:3000) for the landing page. In the app, open **System Tour Guide** (`/demo/workflow`) for the visual map, or see [docs/USER-WORKFLOW.md](docs/USER-WORKFLOW.md).
 
 ## Environment
 

@@ -30,10 +30,10 @@ export const MODULES: {
   },
   {
     slug: 'workflow',
-    name: 'System Workflow',
+    name: 'System Tour Guide',
     group: 'COMMAND CENTER',
     icon: '◎',
-    intro: 'How to use TAX-PRIME end to end — roles, modules, and expected outcomes.',
+    intro: 'Interactive visual guide — pipeline map, provenance chain, platform layers, and module links.',
   },
   {
     slug: 'data-hub',
